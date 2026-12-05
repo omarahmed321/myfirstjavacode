@@ -42,7 +42,7 @@ public class Main {
         output.println("AVG:" + avg);
         output.println("Passed Counter:" + passedCounter);
         output.println("Failed Counter:" + failedCounter);
-
+        output.println("test");
         input.close();
 
     }
